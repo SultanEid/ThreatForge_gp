@@ -1,6 +1,6 @@
 <div align="center">
 
-# ◈ ThreatForge
+# ◈ NetTale
 
 ### Reveal the path. Understand the attack.
 
@@ -18,7 +18,7 @@ Turn captured network evidence into an explorable story of what happened.
 
 ## 🔎 Overview
 
-**ThreatForge** is a web-based system designed for post-incident network attack analysis and reconstruction. It processes previously captured PCAP files to extract network information, identify involved network assets, and classify supported security-related activities using Machine Learning. Through rule-based event correlation and graph-based reconstruction, the system connects related Security Events to reconstruct the attack progression supported by the available network evidence.
+**NetTale** is a web-based system designed for post-incident network attack analysis and reconstruction. It processes previously captured PCAP files to extract network information, identify involved network assets, and classify supported security-related activities using Machine Learning. Through rule-based event correlation and graph-based reconstruction, the system connects related Security Events to reconstruct the attack progression supported by the available network evidence.
 
 At the core of ThreatForge is an original Graphical Domain-Specific Language (GDSL) designed to represent reconstructed attacks through an interactive, asset-focused Attack Graph and Chronological Timeline. The visualization highlights involved Network Assets, their observed or inferred roles, associated security activities, relationships, and attack stages, while allowing users to inspect supporting evidence and understand how the attack may have progressed across the network.
 
