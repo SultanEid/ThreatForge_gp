@@ -24,7 +24,7 @@ At the core of ThreatForge is an original Graphical Domain-Specific Language (GD
 
 ThreatForge is intended for Security Analysts, Students, and Instructors, supporting both post-incident investigation and cybersecurity education through detailed analysis, simplified visualizations, and predefined attack scenarios**.
 
-> **Scope:** Post-incident analysis only. Traceveil is not a live network monitor, intrusion prevention system, or vulnerability scanner.
+> **Scope:** Post-incident analysis only.  NetTale is not a live network monitor, intrusion prevention system, or vulnerability scanner.
 
 ## ✨ What We're Building
 
